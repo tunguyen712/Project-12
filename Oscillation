@@ -1,0 +1,49 @@
+\documentclass[14pt, letterpaper]{article}
+\usepackage{graphicx}
+\usepackage[utf8]{inputenc}   
+\usepackage[T5]{fontenc}     
+\usepackage[vietnamese]{babel}
+\usepackage{caption}
+\usepackage[a4paper, top=1.0cm]{geometry}
+\usepackage{graphicx} %LaTeX package to import graphics
+\graphicspath{{BK/}} %configuring the graphicx package
+\title{\textbf{Study of Oscillations}}
+\author{Project 12}
+\date{October 27th, 2025}
+\setlength{\parindent}{0.5cm} 
+
+\begin{document}
+\maketitle
+\begin{enumerate}
+
+    \item\textbf{\underline{Introduction}}
+
+\setlength{\parindent}{0.5em} \setlength{\parskip}{1em} In 1940, a world-shattering event occurred in the state of Washington where the Tacoma Narrows Bridge was destroyed by resonant vibrations. Although the winds were not particularly strong on that occasion, the “flapping” of the wind across the roadway provided a periodic driving force whose frequency matched that of the bridge. The resulting oscillations of the bridge caused it to ultimately collapse because the bridge design had inadequate built-in safety features.
+
+\setlength{\parindent}{0.5em} \setlength{\parskip}{1em} Oscillation is the special kind of periodic motion occurs in mechanical systems when the force acting on an object is proportional to the position of the object relative to some equilibrium position. If this force is always directed toward the equilibrium, the motion is called \textit{simple harmonic motion}. In many real systems, nonconservative forces such as friction or air resistance also act and retard the motion of the system. Consequently, the mechanical energy of the system diminishes in time, and the motion is said to be damp. 
+
+\setlength{\parindent}{0.5em} \setlength{\parskip}{1em} In this project, we are going to use MatLab to stimulate the forced oscillation motion and calculate related values based on the dynamic equation of forced oscillation in 3 different situations:
+
+\setlength{\parskip}{0em}\begin{itemize} 
+    \item No damped, no stimulated force: b = F = 0
+    \item Damped oscillation: b \(\neq\) 0, F = 0
+    \item Stimulated oscillation: b \(\neq\) 0, F \(\neq\) 0)
+\end{itemize}
+
+\setlength{\parskip}{1em}
+    \item\textbf{\underline{Theory}}
+
+\setlength{\parindent}{0.5em} The damped oscillation of any body due to elastic force can be described by the differential equation: \[\frac{d^2y}{dt^2}+2\beta\frac{dy}{dt}+\omega^{2}_{o}y=\frac{F^{}_{o}}{m}cos(\omega t)\] in which:
+\setlength{\parskip}{0pt} 
+\begin{itemize}
+    \item y: the oscillation displacement
+    \item m: mass of the object
+    \item \(\beta\)=\(\frac{b}{2m}\) with b: damped coefficient
+    \item \(\omega^{}_{o}\): natural frequency of free oscillation
+    \item \(\omega\): angular frequency of stimulating force
+\end{itemize}
+
+
+
+\end{enumerate}
+\end{document}
